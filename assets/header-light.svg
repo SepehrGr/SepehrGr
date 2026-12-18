@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Sepehr Gorgini, frontend engineer">
+<style>
+  .w path { fill:none; stroke:#0a0a0a; stroke-width:1.2; animation:drift linear infinite; }
+  @keyframes drift { to { transform:translateX(-240px); } }
+  .pulse { animation:pulse 2.4s ease-out infinite; transform-origin:62px 266px; }
+  @keyframes pulse { 0% { transform:scale(1); opacity:.6; } 100% { transform:scale(3); opacity:0; } }
+  text { font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  @media (prefers-reduced-motion:reduce) { .w path,.pulse { animation:none; } }
+</style>
+<defs>
+  <linearGradient id="fade" x1="0" x2="1">
+    <stop offset="0.28" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <mask id="m"><rect width="1200" height="340" fill="url(#fade)"/></mask>
+  <clipPath id="c"><rect width="1200" height="340" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="340" fill="#fafafa"/>
+  <g class="w" mask="url(#m)"><path d="M -240 40 Q -180.0 30 -120.0 40 T 0 40 T 120 40 T 240 40 T 360 40 T 480 40 T 600 40 T 720 40 T 840 40 T 960 40 T 1080 40 T 1200 40 T 1320 40 T 1440 40" style="animation-duration:9s;opacity:0.25"/><path d="M -240 58 Q -180.0 42 -120.0 58 T 0 58 T 120 58 T 240 58 T 360 58 T 480 58 T 600 58 T 720 58 T 840 58 T 960 58 T 1080 58 T 1200 58 T 1320 58 T 1440 58" style="animation-duration:16s;opacity:0.40"/><path d="M -240 76 Q -180.0 54 -120.0 76 T 0 76 T 120 76 T 240 76 T 360 76 T 480 76 T 600 76 T 720 76 T 840 76 T 960 76 T 1080 76 T 1200 76 T 1320 76 T 1440 76" style="animation-duration:12s;opacity:0.55"/><path d="M -240 94 Q -180.0 66 -120.0 94 T 0 94 T 120 94 T 240 94 T 360 94 T 480 94 T 600 94 T 720 94 T 840 94 T 960 94 T 1080 94 T 1200 94 T 1320 94 T 1440 94" style="animation-duration:19s;opacity:0.70"/><path d="M -240 112 Q -180.0 78 -120.0 112 T 0 112 T 120 112 T 240 112 T 360 112 T 480 112 T 600 112 T 720 112 T 840 112 T 960 112 T 1080 112 T 1200 112 T 1320 112 T 1440 112" style="animation-duration:15s;opacity:0.25"/><path d="M -240 130 Q -180.0 120 -120.0 130 T 0 130 T 120 130 T 240 130 T 360 130 T 480 130 T 600 130 T 720 130 T 840 130 T 960 130 T 1080 130 T 1200 130 T 1320 130 T 1440 130" style="animation-duration:11s;opacity:0.40"/><path d="M -240 148 Q -180.0 132 -120.0 148 T 0 148 T 120 148 T 240 148 T 360 148 T 480 148 T 600 148 T 720 148 T 840 148 T 960 148 T 1080 148 T 1200 148 T 1320 148 T 1440 148" style="animation-duration:18s;opacity:0.55"/><path d="M -240 166 Q -180.0 144 -120.0 166 T 0 166 T 120 166 T 240 166 T 360 166 T 480 166 T 600 166 T 720 166 T 840 166 T 960 166 T 1080 166 T 1200 166 T 1320 166 T 1440 166" style="animation-duration:14s;opacity:0.70"/><path d="M -240 184 Q -180.0 156 -120.0 184 T 0 184 T 120 184 T 240 184 T 360 184 T 480 184 T 600 184 T 720 184 T 840 184 T 960 184 T 1080 184 T 1200 184 T 1320 184 T 1440 184" style="animation-duration:10s;opacity:0.25"/><path d="M -240 202 Q -180.0 168 -120.0 202 T 0 202 T 120 202 T 240 202 T 360 202 T 480 202 T 600 202 T 720 202 T 840 202 T 960 202 T 1080 202 T 1200 202 T 1320 202 T 1440 202" style="animation-duration:17s;opacity:0.40"/><path d="M -240 220 Q -180.0 210 -120.0 220 T 0 220 T 120 220 T 240 220 T 360 220 T 480 220 T 600 220 T 720 220 T 840 220 T 960 220 T 1080 220 T 1200 220 T 1320 220 T 1440 220" style="animation-duration:13s;opacity:0.55"/><path d="M -240 238 Q -180.0 222 -120.0 238 T 0 238 T 120 238 T 240 238 T 360 238 T 480 238 T 600 238 T 720 238 T 840 238 T 960 238 T 1080 238 T 1200 238 T 1320 238 T 1440 238" style="animation-duration:9s;opacity:0.70"/><path d="M -240 256 Q -180.0 234 -120.0 256 T 0 256 T 120 256 T 240 256 T 360 256 T 480 256 T 600 256 T 720 256 T 840 256 T 960 256 T 1080 256 T 1200 256 T 1320 256 T 1440 256" style="animation-duration:16s;opacity:0.25"/><path d="M -240 274 Q -180.0 246 -120.0 274 T 0 274 T 120 274 T 240 274 T 360 274 T 480 274 T 600 274 T 720 274 T 840 274 T 960 274 T 1080 274 T 1200 274 T 1320 274 T 1440 274" style="animation-duration:12s;opacity:0.40"/><path d="M -240 292 Q -180.0 258 -120.0 292 T 0 292 T 120 292 T 240 292 T 360 292 T 480 292 T 600 292 T 720 292 T 840 292 T 960 292 T 1080 292 T 1200 292 T 1320 292 T 1440 292" style="animation-duration:19s;opacity:0.55"/><path d="M -240 310 Q -180.0 300 -120.0 310 T 0 310 T 120 310 T 240 310 T 360 310 T 480 310 T 600 310 T 720 310 T 840 310 T 960 310 T 1080 310 T 1200 310 T 1320 310 T 1440 310" style="animation-duration:15s;opacity:0.70"/></g>
+  <text x="56" y="76" class="mono" font-size="15" fill="#6b6b6b" letter-spacing="1">SEPEHRGR.DEV</text>
+  <text x="52" y="172" font-size="76" font-weight="600" fill="#0a0a0a" letter-spacing="-3">Sepehr Gorgini</text>
+  <text x="56" y="216" font-size="24" fill="#6b6b6b" letter-spacing="-0.3">Frontend engineer. React, Next.js, TypeScript.</text>
+  <circle class="pulse" cx="62" cy="266" r="5" fill="#16a34a"/>
+  <circle cx="62" cy="266" r="5" fill="#16a34a"/>
+  <text x="80" y="272" font-size="17" fill="#0a0a0a">Open to frontend roles in Germany</text>
+</g>
+</svg>
